@@ -2,4 +2,4 @@ Welcome to the ScuroFurniture wiki!
 
 # API reference
 * [AbstractDrawerBlock](AbstractDrawerBlock)
-* [Custom Wood Furniture](Custom wood furniture)
+* [Custom Wood Furniture](Custom Wood Furniture)
